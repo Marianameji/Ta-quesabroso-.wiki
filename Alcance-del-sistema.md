@@ -1,12 +1,14 @@
-el sistema va a permitir:
+El sistema va a permitir:
 
-satisfacer a las personas que necesitan información sobre sus mascotas,
+Satisfacer a las personas que necesitan información sobre sus mascotas,
 ya que muchas veces estamos en apuros y no sabremos como reaccionar.
 
-mostraremos los primeros auxilios.
+Mostrar información os primeros auxilios.
 
-como tratar bien a nuestra mascota.
+Informar sobre el manejo adecuado de las mascotas.
 
-que hacer si nuestra mascota es agresiva.
+Mostrar información de proveedores de bienes y servicios relacionados con las mascotas.
 
-etc.
+Registrar información de propietarios y mascotas 
+
+
