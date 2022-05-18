@@ -1,2 +1,9 @@
-###  Funcionales: trabajar 24 horas al día, los días Sábados y Domingos 
-###  No funcionales: Trabar solo 12 horas, con atención al cliente 
+###  Funcionales:
+1. Registros de usuarios.
+1. Registro y consulta de proveedores de bienes y servicios.
+1. Registro y consulta de información de ayuda sobre el manejo de mascotas
+1. Información de mascotas extraviadas.
+###  No funcionales: 
+1. Trabajar solo 24/7 dias.
+1. De fácil acceso 
+1. Logo de acuerdo al sitio.
