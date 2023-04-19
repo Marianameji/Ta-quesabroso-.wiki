@@ -1,14 +1,15 @@
-El sistema va a permitir:
+Ta'quesabroso! 
 
-Satisfacer a las personas que necesitan información sobre sus mascotas,
-ya que muchas veces estamos en apuros y no sabremos como reaccionar.
+* nos permitirá conocer nuevos sabores pertenecientes a nuestro pais amigo, México.
 
-Mostrar información os primeros auxilios.
+* Diferenciar la gastronomía entre ambos paises.
 
-Informar sobre el manejo adecuado de las mascotas.
+* Brindar a nuestros comensales una experiencia gastronómica única e inolvidable generando una gran 
+satisfacción que capte la atención de nuestros clientes y conseguir convertirnos en uno de los
+emprendimientos mas apetecidos . 
 
-Mostrar información de proveedores de bienes y servicios relacionados con las mascotas.
 
-Registrar información de propietarios y mascotas 
+
+
 
 
