@@ -1,4 +1,5 @@
-Mariana Mejía Zapata: analista 
-Evelyn Hincapié Serna: programadora y lester 
-Daniela Valentina Rodriguez Fernandez: gerente y documentadora
-Ana Sofia Ospina Manco: diseñadora y analista
+Mariana Mejía Zapata: Gerente general
+Evelyn Hincapié Serna: Subgerente
+Daniela Valentina Rodríguez Fernández: Chef
+Sebastián Carillo Gutiérrez: Diseñador de publicidad
+
