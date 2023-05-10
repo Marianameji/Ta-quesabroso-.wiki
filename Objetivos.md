@@ -1,5 +1,8 @@
-# General:
-# Específicos:
+# Objetivo General:
+Crear una app que permita mostrar la información acerca de ¡TA' QUE SABROSO!
+
+# Objetivo específicos:
 1. Investigar 
-1. Diseñar publicidad
-1. Implementar la información necesaria sobre nuestro menú.
+2. Diseñar publicidad
+3. Implementar 
+4.promocionar
