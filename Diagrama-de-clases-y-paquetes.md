@@ -1,1 +1,1 @@
-![drawio](https://github.com/Marianameji/Ta-quesabroso-/blob/main/Diagrama%20sin%20t%C3%ADtulo.drawio.pdf)
+![taque](https://github.com/Marianameji/Ta-quesabroso-/blob/main/diagramataque.png)
