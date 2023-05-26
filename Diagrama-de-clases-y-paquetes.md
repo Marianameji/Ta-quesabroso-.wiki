@@ -1,2 +1,1 @@
-![clases](https://github.com/Marianameji/Ta-quesabroso-/blob/main/imagen_2023-05-24_075235594.png)
-
+https://github.com/Marianameji/Ta-quesabroso-/blob/main/Diagrama%20sin%20t%C3%ADtulo.drawio.pdf
