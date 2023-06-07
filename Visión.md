@@ -1,2 +1,2 @@
 Nuestra visión es comenzar nuestro proyecto en la institución 
-y luego poder extenderlo y darlo a conocer a la ciudad.Conseguir crecer a nivel nacional, conservando siempre nuestra calidad y una excelente atención y servicio. Además de llegar a más personas cada día mediante un servicio más accesible”
+y luego poder extenderlo y darlo a conocer a la ciudad.Conseguir crecer a nivel nacional, conservando siempre nuestra calidad y una excelente atención y servicio. Además de llegar a más personas cada día mediante un servicio más accesible. 
