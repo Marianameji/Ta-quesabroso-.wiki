@@ -1,3 +1,2 @@
 Nuestra idea principal es promover y hacer conocer un sabor distintito 
-al que estamos acostumbrados como lo es el de nuestro querido amigo México,
-que tiene una gran gastronomía que mostrar.
+al que estamos acostumbrados como lo es el de nuestro querido amigo México,que tiene una gran gastronomía que mostrar.Nos dedicamos a satisfacer las necesidades gastronómicas de nuestros clientes, preparando y ofreciendo alimentos y servicios de la calidad más alta y una atención personalizada que asegure su satisfacción
