@@ -7,7 +7,7 @@
 
 **Adicionales**
 
-*Tajín
-*Ají
-*Chíle
-*Pimienta
+★Tajín
+★Ají
+★Chíle
+★Pimienta
