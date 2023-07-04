@@ -1,4 +1,4 @@
-Menú
+**Menú**
 
 * Plato de la casa: Tacos
 * Gomitas enchiladas
