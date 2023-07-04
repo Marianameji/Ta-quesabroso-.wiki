@@ -1,4 +1,4 @@
-### Usos:
+![](https://github.com/Marianameji/Ta-quesabroso-/blob/main/Anotaci%C3%B3n%202023-07-04%20093914.png)### Usos:
 
 ✔**Registro de usuario:** El usuario crea una cuenta personal en la plataforma proporcionando sus datos básicos, lo que le permite acceder a todas las funcionalidades del sistema.
 
