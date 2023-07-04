@@ -1,1 +1,1 @@
-![](https://github.com/Marianameji/Ta-quesabroso-/blob/main/Anotaci%C3%B3n%202023-06-13%20164223.png)
+![](https://github.com/Marianameji/Ta-quesabroso-/blob/main/correcion.png)
