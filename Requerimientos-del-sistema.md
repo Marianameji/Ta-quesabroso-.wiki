@@ -11,7 +11,7 @@
 
 ➜**Seguimiento de pedidos:** Los usuarios deben poder realizar un seguimiento en tiempo real del estado de sus pedidos, recibir notificaciones sobre el progreso y la hora estimada de entrega.
 
-Calificación y comentarios: Los usuarios deben poder calificar los platos y dejar comentarios sobre la calidad del servicio recibido.
+➜**Calificación y comentarios:** Los usuarios deben poder calificar los platos y dejar comentarios sobre la calidad del servicio recibido.
 
 ###  No funcionales: 
 1. **Logo de acuerdo al sitio.**
