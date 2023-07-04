@@ -1,6 +1,6 @@
-•Objetivo principal proporcionar a los usuarios una plataforma en línea para explorar, ordenar y disfrutar de una variedad de opciones de comida. El sistema se desarrollará como una aplicación web o móvil que permitirá a los usuarios realizar las siguientes acciones:
+•**Objetivo principal:** proporcionar a los usuarios una plataforma en línea para explorar, ordenar y disfrutar de una variedad de opciones de comida. El sistema se desarrollará como una aplicación web o móvil que permitirá a los usuarios realizar las siguientes acciones:
 
-•Registro de usuarios: Los usuarios podrán crear una cuenta personal en la plataforma proporcionando su información básica, como nombre, dirección, número de teléfono y dirección de correo electrónico.
+•**Registro de usuarios:** Los usuarios podrán crear una cuenta personal en la plataforma proporcionando su información básica, como nombre, dirección, número de teléfono y dirección de correo electrónico.
 
 •Exploración de opciones de comida: Los usuarios podrán navegar por una amplia gama de opciones de comida disponibles en diferentes categorías, como desayuno, almuerzo, cena, postres, etc. El sistema mostrará detalles como el nombre del plato, la descripción, los ingredientes y el precio.
 
