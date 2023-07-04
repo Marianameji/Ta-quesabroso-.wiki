@@ -10,4 +10,4 @@
 
 ▸**Problemas de calidad y consistencia:** Debido a la naturaleza descentralizada de los restaurantes asociados, puede existir una variabilidad en la calidad y consistencia de los platos ofrecidos. Algunos usuarios pueden experimentar diferencias significativas en la preparación y sabor de un mismo plato de diferentes restaurantes.
 
-Riesgo de fraudes y problemas de seguridad: Como cualquier plataforma en línea que maneja pagos y datos personales, existe un riesgo potencial de fraudes y violaciones de seguridad. Es importante implementar medidas de seguridad robustas, como encriptación de datos y sistemas de autenticación, para proteger la información sensible de los usuarios.
+▸**Riesgo de fraudes y problemas de seguridad:** Como cualquier plataforma en línea que maneja pagos y datos personales, existe un riesgo potencial de fraudes y violaciones de seguridad. Es importante implementar medidas de seguridad robustas, como encriptación de datos y sistemas de autenticación, para proteger la información sensible de los usuarios.
