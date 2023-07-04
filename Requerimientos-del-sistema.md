@@ -17,16 +17,16 @@ Calificación y comentarios: Los usuarios deben poder calificar los platos y dej
 1. Logo de acuerdo al sitio.
 
 
-Usabilidad: El sistema debe ser fácil de usar, intuitivo y proporcionar una experiencia de usuario fluida.
+•Usabilidad: El sistema debe ser fácil de usar, intuitivo y proporcionar una experiencia de usuario fluida.
 
-Seguridad: El sistema debe implementar medidas de seguridad adecuadas para proteger los datos personales de los usuarios y las transacciones realizadas.
+•Seguridad: El sistema debe implementar medidas de seguridad adecuadas para proteger los datos personales de los usuarios y las transacciones realizadas.
 
-Disponibilidad y rendimiento: El sistema debe estar disponible y responder de manera rápida y eficiente, sin tiempos de inactividad significativos.
+•Disponibilidad y rendimiento: El sistema debe estar disponible y responder de manera rápida y eficiente, sin tiempos de inactividad significativos.
 
-Escalabilidad: El sistema debe ser capaz de manejar un alto volumen de usuarios y transacciones, sin comprometer su rendimiento.
+•Escalabilidad: El sistema debe ser capaz de manejar un alto volumen de usuarios y transacciones, sin comprometer su rendimiento.
 
-Adaptabilidad a dispositivos: La plataforma debe ser compatible con dispositivos móviles, permitiendo a los usuarios acceder y realizar pedidos desde sus teléfonos inteligentes o tabletas.
+•Adaptabilidad a dispositivos: La plataforma debe ser compatible con dispositivos móviles, permitiendo a los usuarios acceder y realizar pedidos desde sus teléfonos inteligentes o tabletas.
 
-Integración con pasarelas de pago: El sistema debe integrarse con pasarelas de pago confiables y seguras para procesar las transacciones de manera eficiente.
+•Integración con pasarelas de pago: El sistema debe integrarse con pasarelas de pago confiables y seguras para procesar las transacciones de manera eficiente.
 
-Soporte multilingüe: El sistema debe ser capaz de admitir múltiples idiomas para adaptarse a diferentes usuarios.
+•Soporte multilingüe: El sistema debe ser capaz de admitir múltiples idiomas para adaptarse a diferentes usuarios.
