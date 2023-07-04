@@ -1,4 +1,4 @@
-<n1> Funcionales: <br>
+<n2> Funcionales: <br>
 ➜**Registro de usuarios:** El sistema debe permitir a los usuarios crear una cuenta personal proporcionando su información básica, como nombre, dirección, número de teléfono y correo electrónico.
 
 ➜**Exploración de opciones de comida:** Los usuarios deben poder navegar y explorar diferentes categorías de comida, ver detalles de los platos como nombre, descripción, ingredientes y precios.
