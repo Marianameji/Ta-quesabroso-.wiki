@@ -5,4 +5,4 @@ Crear una app que permita mostrar la información acerca de ¡TA' QUE SABROSO!
 1. Investigar: Investigar sabores de nuestro amigo País, México, También investigar las preferencias de nuestros clientes y sus gustos. 
 2. Implementar: Debemos implementar una página web qué nos brinde la información necesaria para satisfacer nuestras necesidades y la de nuestros clientes.
 3. Diseñar publicidad: Nuestra idea es implementar una página web con diseños que llamen la atención de nuestro proyecto.  <br>
-4.promocionar: dar a conocer a todos nuestros conocidos nuestro emprendimiento.
+4. promocionar: dar a conocer a todos nuestros conocidos nuestro emprendimiento.
