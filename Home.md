@@ -1,4 +1,4 @@
-Bienvenidos a ¡TA'QUE'SABROSO! Un lugar único y creado para ti.
+**Bienvenidos a ¡TA'QUE'SABROSO! Un lugar único y creado para ti.**
 
  "MÉXICO EN CASA"
 
