@@ -10,6 +10,6 @@
 
 •**Gestión de pagos:** El sistema permitirá a los usuarios realizar pagos en línea de forma segura utilizando métodos de pago populares, como tarjetas de crédito, débito o billeteras digitales. Se integrará con una pasarela de pago confiable para procesar las transacciones.
 
-•Seguimiento de pedidos: Una vez que se realice un pedido, los usuarios podrán realizar un seguimiento en tiempo real para saber el estado de su entrega. Recibirán notificaciones sobre el progreso del pedido, desde la preparación hasta la entrega.
+•**Seguimiento de pedidos:** Una vez que se realice un pedido, los usuarios podrán realizar un seguimiento en tiempo real para saber el estado de su entrega. Recibirán notificaciones sobre el progreso del pedido, desde la preparación hasta la entrega.
 
-•Calificaciones y comentarios: Los usuarios podrán dejar comentarios y calificaciones sobre los platos y el servicio recibido. Esto permitirá a otros usuarios tener referencias y ayudará a mejorar la calidad del servicio.
+•**Calificaciones y comentarios:** Los usuarios podrán dejar comentarios y calificaciones sobre los platos y el servicio recibido. Esto permitirá a otros usuarios tener referencias y ayudará a mejorar la calidad del servicio.
